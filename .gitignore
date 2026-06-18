@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Experiment outputs (pinned to the repo root via STABLEWM_HOME)
+checkpoints/
+evals/
+plots/
+logs/
+hydra_outputs/
+outputs/
+multirun/
+wandb/
+
+# Generated artifacts
+comparison.md
+comparison_results.json
+*_results.txt
+*.log
+*.ckpt
+*.h5
+
+# OS / editor
+.DS_Store
